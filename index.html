@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404: Page Drifted Away</title>
+    <!-- Google Fonts for premium modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Link to local CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Sleek Minimalist White Room Container -->
+    <div class="room-container">
+
+        <!-- Main Interactive Viewport -->
+        <main class="scene-viewport">
+
+            <!-- Shorter Modern Pedestal Fan (3D Right-Facing perspective) -->
+            <div class="fan-container" id="fan-container">
+                <svg class="pedestal-fan" viewBox="0 0 300 700" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Component definitions (gradients, reusable blade geometry) -->
+                    <defs>
+                        <linearGradient id="bladeGradient" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="rgba(130,140,160,0.18)" />
+                            <stop offset="50%" stop-color="rgba(100,110,130,0.1)" />
+                            <stop offset="100%" stop-color="rgba(130,140,160,0.18)" />
+                        </linearGradient>
+                        <path id="symmetric-blade"
+                            d="M 162 260 C 146 240, 138 200, 142 185 C 148 175, 162 172, 162 172 C 162 172, 176 175, 182 185 C 186 200, 178 240, 162 260 Z"
+                            fill="url(#bladeGradient)" stroke="rgba(120,125,140,0.2)" stroke-width="0.8" />
+
+                        <radialGradient id="capGradient" cx="40%" cy="40%">
+                            <stop offset="0%" stop-color="#ffffff" />
+                            <stop offset="50%" stop-color="#f0f0f6" />
+                            <stop offset="100%" stop-color="#d8d8e2" />
+                        </radialGradient>
+
+                        <linearGradient id="cageGradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#b8b8c2" />
+                            <stop offset="50%" stop-color="#d5d5de" />
+                            <stop offset="100%" stop-color="#a0a0ac" />
+                        </linearGradient>
+
+                        <linearGradient id="poleGradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#a0a0ae" />
+                            <stop offset="40%" stop-color="#d0d0da" />
+                            <stop offset="60%" stop-color="#e8e8f0" />
+                            <stop offset="100%" stop-color="#a8a8b5" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Heavy weighted pedestal stand with circular base and power cable -->
+                    <ellipse cx="150" cy="648" rx="75" ry="12" fill="#d8d8e0" />
+                    <rect x="75" y="648" width="150" height="6" rx="0" fill="#c8c8d2" />
+                    <ellipse cx="150" cy="654" rx="75" ry="12" fill="#bbbbc8" />
+                    <ellipse cx="150" cy="647" rx="55" ry="7" fill="none" stroke="rgba(255,255,255,0.5)"
+                        stroke-width="1" />
+                    <ellipse cx="150" cy="648" rx="18" ry="4" fill="#a8a8b5" />
+
+                    <path id="power-wire"
+                        d="M 150 260 C 150 310, 145 400, 140 480 C 135 560, 100 620, 80 660 C 60 700, 30 680, -10 690 C -50 700, -100 695, -3000 695"
+                        fill="none" stroke="#2c2c35" stroke-width="3" stroke-linecap="round" />
+                    <path id="power-pulse"
+                        d="M 150 260 C 150 310, 145 400, 140 480 C 135 560, 100 620, 80 660 C 60 700, 30 680, -10 690 C -50 700, -100 695, -3000 695"
+                        fill="none" stroke="#e8e8e0" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="80 320"
+                        stroke-dashoffset="0" opacity="0.75" />
+
+                    <!-- Tapered chrome pole with height-adjustment collar rings -->
+                    <rect x="146" y="316" width="8" height="332" rx="4" fill="url(#poleGradient)" />
+                    <rect x="142" y="430" width="16" height="6" rx="3" fill="#909098" />
+                    <rect x="142" y="438" width="16" height="6" rx="3" fill="#7a7a85" />
+                    <rect x="143" y="600" width="14" height="5" rx="2.5" fill="#909098" />
+
+                    <!-- Fan Head Assembly with 3D oscillating head -->
+                    <g class="fan-head-assembly">
+                        <!-- Back guard cage with wireframe spokes -->
+                        <ellipse cx="138" cy="260" rx="82" ry="96" fill="none" stroke="url(#cageGradient)"
+                            stroke-width="1" opacity="0.5" />
+                        <ellipse cx="138" cy="260" rx="76" ry="90" fill="none" stroke="#cbcbc5" stroke-width="0.5"
+                            opacity="0.35" />
+                        <ellipse cx="138" cy="260" rx="68" ry="82" fill="none" stroke="#d5d5dd" stroke-width="0.4"
+                            opacity="0.25" />
+                        <line x1="138" y1="164" x2="138" y2="356" stroke="#d5d5dd" stroke-width="0.5" opacity="0.5" />
+                        <line x1="56" y1="260" x2="220" y2="260" stroke="#d5d5dd" stroke-width="0.5" opacity="0.5" />
+                        <line x1="78" y1="185" x2="198" y2="335" stroke="#dddde5" stroke-width="0.35" opacity="0.35" />
+                        <line x1="78" y1="335" x2="198" y2="185" stroke="#dddde5" stroke-width="0.35" opacity="0.35" />
+
+                        <!-- Rotating triple blades -->
+                        <g class="fan-blades" id="fan-blades">
+                            <circle cx="162" cy="260" r="18" fill="#b0b0ba" />
+                            <circle cx="162" cy="260" r="14" fill="#c0c0cc" />
+                            <circle cx="158" cy="256" r="6" fill="rgba(255,255,255,0.2)" />
+
+                            <use href="#symmetric-blade" />
+                            <use href="#symmetric-blade" transform="rotate(120 162 260)" />
+                            <use href="#symmetric-blade" transform="rotate(240 162 260)" />
+                        </g>
+
+                        <!-- Front guard cage and concentric structural rings -->
+                        <ellipse cx="168" cy="260" rx="88" ry="98" fill="none" stroke="url(#cageGradient)"
+                            stroke-width="2" />
+                        <ellipse cx="168" cy="260" rx="82" ry="92" fill="none" stroke="#c0c0ca" stroke-width="0.9"
+                            opacity="0.8" />
+                        <ellipse cx="168" cy="260" rx="72" ry="82" fill="none" stroke="#cbcbd4" stroke-width="0.6"
+                            opacity="0.5" />
+                        <ellipse cx="168" cy="260" rx="60" ry="70" fill="none" stroke="#d2d2dc" stroke-width="0.5"
+                            opacity="0.35" />
+                        <line x1="168" y1="162" x2="168" y2="358" stroke="#b8b8c2" stroke-width="0.9" />
+                        <line x1="80" y1="260" x2="256" y2="260" stroke="#b8b8c2" stroke-width="0.9" />
+                        <line x1="102" y1="182" x2="234" y2="338" stroke="#c5c5d0" stroke-width="0.5" opacity="0.6" />
+                        <line x1="102" y1="338" x2="234" y2="182" stroke="#c5c5d0" stroke-width="0.5" opacity="0.6" />
+
+                        <!-- Front center logo cap with dome shine highlight -->
+                        <circle cx="168" cy="260" r="14" fill="url(#capGradient)" stroke="#a8a8b2" stroke-width="1.2" />
+                        <ellipse cx="165" cy="256" rx="5" ry="4" fill="rgba(255,255,255,0.45)" />
+                    </g>
+                </svg>
+            </div>
+
+            <!-- Air / Breeze Lines -->
+            <div class="wind-container">
+                <svg class="wind-svg" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg">
+                    <path class="wind-line wind-line-1" d="M 30,70 Q 200,30 400,90 T 750,60 T 980,80" />
+                    <path class="wind-line wind-line-2" d="M 10,130 Q 170,170 370,110 T 720,140 T 990,120" />
+                    <path class="wind-line wind-line-3" d="M 50,190 Q 220,150 420,210 T 760,170 T 970,190" />
+                    <path class="wind-line wind-line-4" d="M 20,260 Q 180,300 380,240 T 700,270 T 980,250" />
+                    <path class="wind-line wind-line-5" d="M 60,320 Q 250,280 450,340 T 780,300 T 960,320" />
+                    <path class="wind-line wind-line-6" d="M 40,40 Q 220,10 430,70 T 740,50 T 970,60" />
+                    <path class="wind-line wind-line-7" d="M 0,220 Q 190,190 390,250 T 710,210 T 990,230" />
+                    <path class="wind-line wind-line-8" d="M 80,360 Q 270,330 470,390 T 790,350 T 950,370" />
+                </svg>
+            </div>
+
+            <!-- Right Component: Rectangular Wooden Table -->
+            <div class="table-container">
+                <svg class="wooden-table" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <!-- Dark wood gradient for table top -->
+                        <linearGradient id="tableWoodGradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#5c4033" />
+                            <stop offset="30%" stop-color="#6b4c3a" />
+                            <stop offset="70%" stop-color="#7a5844" />
+                            <stop offset="100%" stop-color="#5c4033" />
+                        </linearGradient>
+                        <!-- Wood gradient for table top edge -->
+                        <linearGradient id="tableEdgeGradient" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#4a3528" />
+                            <stop offset="100%" stop-color="#6b4c3a" />
+                        </linearGradient>
+                        <!-- Wood gradient for legs -->
+                        <linearGradient id="tableLegGradient" x1="0" y1="0" x2="1" y2="0">
+                            <stop offset="0%" stop-color="#4a3528" />
+                            <stop offset="40%" stop-color="#6b4c3a" />
+                            <stop offset="60%" stop-color="#7a5844" />
+                            <stop offset="100%" stop-color="#4a3528" />
+                        </linearGradient>
+                        <!-- Shadow gradient -->
+                        <radialGradient id="tableShadowGradient" cx="50%" cy="50%">
+                            <stop offset="0%" stop-color="rgba(0,0,0,0.12)" />
+                            <stop offset="100%" stop-color="rgba(0,0,0,0)" />
+                        </radialGradient>
+                    </defs>
+
+                    <!-- Table shadow and legs built with 3D perspective -->
+                    <ellipse cx="200" cy="470" rx="120" ry="20" fill="url(#tableShadowGradient)" />
+                    <rect x="60" y="310" width="18" height="105" rx="3" fill="url(#tableLegGradient)" />
+                    <rect x="60" y="410" width="18" height="12" rx="2" fill="#3d2a20" />
+                    <rect x="322" y="310" width="18" height="105" rx="3" fill="url(#tableLegGradient)" />
+                    <rect x="322" y="410" width="18" height="12" rx="2" fill="#3d2a20" />
+                    <rect x="40" y="310" width="18" height="150" rx="3" fill="url(#tableLegGradient)" />
+                    <rect x="40" y="455" width="18" height="12" rx="2" fill="#3d2a20" />
+                    <rect x="342" y="310" width="18" height="150" rx="3" fill="url(#tableLegGradient)" />
+                    <rect x="342" y="455" width="18" height="12" rx="2" fill="#3d2a20" />
+
+                    <!-- 3D perspective wooden table top with grain lines and surface highlights -->
+                    <polygon points="60,280 340,280 360,310 40,310" fill="url(#tableWoodGradient)" />
+                    <rect x="40" y="310" width="320" height="12" fill="url(#tableEdgeGradient)" />
+                    <polygon points="40,310 60,280 60,292 40,322" fill="#4a3528" />
+                    <polygon points="340,280 360,310 360,322 340,292" fill="#4a3528" />
+                    <polygon points="70,285 330,285 345,308 55,308" fill="rgba(255,255,255,0.05)" />
+                    <line x1="80" y1="288" x2="320" y2="288" stroke="rgba(0,0,0,0.1)" stroke-width="0.5" />
+                    <line x1="75" y1="295" x2="325" y2="295" stroke="rgba(0,0,0,0.1)" stroke-width="0.5" />
+                    <line x1="70" y1="302" x2="330" y2="302" stroke="rgba(0,0,0,0.1)" stroke-width="0.5" />
+
+                    <!-- Decorative closed leather book lying on table -->
+                    <g transform="translate(185, 272) rotate(3)">
+                        <ellipse cx="35" cy="38" rx="42" ry="8" fill="rgba(0,0,0,0.15)" />
+
+                        <rect x="8" y="4" width="60" height="32" rx="1" fill="#f5f0e0" stroke="#d8d0c0"
+                            stroke-width="0.3" />
+                        <line x1="68" y1="6" x2="68" y2="34" stroke="#e8e0d0" stroke-width="0.4" />
+                        <line x1="67" y1="6" x2="67" y2="34" stroke="#ece4d4" stroke-width="0.3" />
+                        <line x1="66" y1="7" x2="66" y2="33" stroke="#e8e0d0" stroke-width="0.3" />
+                        <line x1="10" y1="35" x2="66" y2="35" stroke="#e0d8c8" stroke-width="0.4" />
+                        <line x1="10" y1="34" x2="66" y2="34" stroke="#ece4d4" stroke-width="0.3" />
+
+                        <rect x="5" y="2" width="64" height="35" rx="2" fill="#5a1a2a" stroke="#3d1018"
+                            stroke-width="0.5" />
+
+                        <rect x="3" y="1" width="6" height="36" rx="3" fill="#4a1220" />
+                        <rect x="5" y="1" width="3" height="36" fill="#5a1a2a" />
+                        <line x1="5" y1="3" x2="5" y2="35" stroke="rgba(255,255,255,0.1)" stroke-width="0.5" />
+                        <rect x="3" y="6" width="6" height="1.5" rx="0.5" fill="#6a2535" />
+                        <rect x="3" y="30" width="6" height="1.5" rx="0.5" fill="#6a2535" />
+
+                        <rect x="6" y="0" width="64" height="35" rx="2" fill="#6b2030" stroke="#4a1220"
+                            stroke-width="0.6" />
+                        <rect x="6" y="0" width="64" height="35" rx="2" fill="url(#tableWoodGradient)" opacity="0.05" />
+
+                        <rect x="12" y="5" width="52" height="25" rx="1" fill="none" stroke="#7a3040"
+                            stroke-width="0.5" />
+                        <rect x="14" y="7" width="48" height="21" rx="1" fill="none" stroke="#7a3040" stroke-width="0.3"
+                            opacity="0.6" />
+
+                        <line x1="20" y1="14" x2="56" y2="14" stroke="#8a3848" stroke-width="1.2"
+                            stroke-linecap="round" />
+                        <line x1="25" y1="18" x2="51" y2="18" stroke="#8a3848" stroke-width="0.8"
+                            stroke-linecap="round" />
+                        <line x1="30" y1="21.5" x2="46" y2="21.5" stroke="#7a3040" stroke-width="0.5"
+                            stroke-linecap="round" />
+
+                        <rect x="8" y="1" width="28" height="14" rx="2" fill="rgba(255,255,255,0.06)" />
+                    </g>
+
+                    <!-- Stack of decorative papers layered for organic depth -->
+                    <g transform="translate(250, 265) rotate(5)">
+                        <ellipse cx="30" cy="52" rx="42" ry="12" fill="rgba(0,0,0,0.18)" />
+                        <rect x="-4" y="4" width="68" height="50" fill="#f2f2f2" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="-3" y="3" width="66" height="48" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="-2" y="2" width="64" height="46" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="0" y="0" width="60" height="45" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="1" y="-1" width="59" height="46" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="-1" y="1" width="61" height="44" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="2" y="-2" width="58" height="47" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="-2" y="0" width="62" height="45" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="1" y="-1" width="59" height="46" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="0" y="1" width="60" height="44" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="-1" y="-1" width="61" height="46" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="2" y="0" width="58" height="45" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="-1" y="-2" width="61" height="47" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="0" y="0" width="60" height="45" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="1" y="1" width="59" height="44" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="-1" y="-1" width="61" height="46" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="2" y="0" width="58" height="45" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="0" y="-1" width="60" height="46" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="-1" y="1" width="61" height="44" fill="#f8f8f8" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="1" y="0" width="59" height="45" fill="#fafafa" stroke="#e2e2e2" stroke-width="0.5"
+                            rx="2" />
+                        <rect x="0" y="0" width="60" height="45" fill="#fefefe" stroke="#e0e0e0" stroke-width="0.5"
+                            rx="2" />
+                        <line x1="5" y1="8" x2="55" y2="8" stroke="#d0d0d0" stroke-width="0.5" />
+                        <line x1="5" y1="14" x2="55" y2="14" stroke="#d0d0d0" stroke-width="0.5" />
+                        <line x1="5" y1="20" x2="55" y2="20" stroke="#d0d0d0" stroke-width="0.5" />
+                        <line x1="5" y1="26" x2="55" y2="26" stroke="#d0d0d0" stroke-width="0.5" />
+                        <line x1="5" y1="32" x2="40" y2="32" stroke="#d0d0d0" stroke-width="0.5" />
+                        <path d="M 55 0 Q 60 5 58 10" stroke="#e0e0e0" stroke-width="0.5" fill="none" />
+                    </g>
+                </svg>
+            </div>
+
+            <!-- Flipping Papers Container -->
+            <div class="papers-wrapper">
+                <div class="papers-container">
+                    <div class="paper"></div>
+                    <div class="paper">
+                        <div class="content">
+                            <h1>404</h1>
+                        </div>
+                    </div>
+                    <div class="paper"></div>
+                    <div class="paper">
+                        <div class="content">
+                            <h1>404</h1>
+                        </div>
+                    </div>
+                    <div class="paper"></div>
+                    <div class="paper">
+                        <div class="content">
+                            <h1>404</h1>
+                        </div>
+                    </div>
+                    <div class="paper"></div>
+                    <div class="paper">
+                        <div class="content">
+                            <h1>404</h1>
+                        </div>
+                    </div>
+                    <div class="paper"></div>
+                    <div class="paper">
+                        <div class="content">
+                            <h1>404</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom JS File -->
+    <script src="app.js"></script>
+</body>
+
+</html>
